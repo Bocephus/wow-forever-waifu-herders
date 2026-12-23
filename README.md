@@ -1,15 +1,16 @@
 # wow-forever
 
-A place to keep and share World of Warcraft addon lists and configurations.
+Recommended addons and configurations for **World of Warcraft: Forever**, plus the addon lists and configs that individual players run.
 
 ## Layout
 
 | Folder | What goes in it |
 | --- | --- |
-| [`addons/`](addons/README.md) | Addon lists, conflict reviews and recommendations. Start with the [Addon Overhaul Review](addons/WoW%20Forever%20Addon%20Overhaul%20Review.md) |
-| [`configs/`](configs/) | Exported profiles, import strings, and settings files |
+| [`recommended/`](recommended/README.md) | The recommended addon list, a good place to start |
+| [`recommended/configs/`](recommended/configs/README.md) | Settings and profiles for the recommended addons |
+| [`players/`](players/README.md) | Each player's own addon list and configs, for example [Bocephus](players/Bocephus/README.md) |
 
 ## Using a config
 
-1. Install the addons listed in `addons/`.
-2. Find the matching file in `configs/` and import it in game, or copy it into your `WTF` folder as noted in the file.
+1. Install the addons on the [recommended list](recommended/README.md), or the list of the player whose setup you want.
+2. Find the matching file in that `configs/` folder and import it in game, or copy it into your `WTF` folder as the file says.
