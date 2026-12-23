@@ -22,7 +22,7 @@ Everything below is optional. Install whichever ones you like, or none of them.
 - [Baganator](https://www.curseforge.com/wow/addons/baganator): combined bags and bank. Also install [Syndicator](https://www.curseforge.com/wow/addons/syndicator), which Baganator needs.
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
 - [OpenMap](https://www.curseforge.com/wow/addons/openmap): seamless world map
-- [Pawn](https://www.curseforge.com/wow/addons/pawn): upgrade comparison
+- [Pawn](https://www.curseforge.com/wow/addons/pawn) or [GearQuest Forever](https://www.curseforge.com/wow/addons/gearquest-forever): pick one. Pawn compares items and marks upgrades; GearQuest Forever recommends gear and shows where to get it.
 
 > [!TIP]
 > OpenMap and DungeonJournal can both try to show dungeon maps. [OpenMap - No Dungeon Map](https://www.curseforge.com/wow/addons/openmap-nodungeonmap) hands dungeon maps to DungeonJournal so they don't conflict.
