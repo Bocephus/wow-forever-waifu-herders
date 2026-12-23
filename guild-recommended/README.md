@@ -1,12 +1,12 @@
 ---
-title: Recommended addons
+title: Guild Member Recommended Addons
 updated: 2026-12-23
 based_on: players/Bocephus (Dec 22, 2026)
 ---
 
-# Recommended addons
+# Guild Member Recommended Addons
 
-A starting set of addons for **World of Warcraft: Forever**. It starts from [Bocephus's current list](../players/Bocephus/WoW%20Forever%20Addon%20Overhaul%20Review.md), which also explains which addon handles each job when several of them overlap. Ready-made settings for these addons go in [configs](configs/README.md).
+The addons Waifu Herders guild members recommend for **World of Warcraft: Forever**. The list starts from [Bocephus's current list]((../players/Bocephus/WoW%20Forever%20Addon%20Overhaul%20Review.md)), which also explains which addon handles each job when several of them overlap. Ready-made settings for these addons go in [configs](configs/README.md). For a shorter set to begin with, see the [starter addons](../starter/README.md).
 
 > [!NOTE]
 > Download the file marked **Forever** on CurseForge. Classic Era, TBC or Retail builds won't load. Nothing here was tested in game for this list. The descriptions come from each addon's page.
@@ -152,4 +152,4 @@ Install only for the classes you play.
 
 Several of these addons can do the same job, such as chat, bags, buff reminders or auto accepting quests. Pick one addon for each job and turn the option off in the others. The [overlapping features table](../players/Bocephus/WoW%20Forever%20Addon%20Overhaul%20Review.md#overlapping-features) has a suggestion for each one.
 
-Up: [wow-forever](../README.md)
+Up: [wow-forever-waifu-herders](../README.md)

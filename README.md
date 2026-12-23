@@ -1,16 +1,16 @@
-# wow-forever
+# wow-forever-waifu-herders
 
-Recommended addons and configurations for **World of Warcraft: Forever**, plus the addon lists and configs that individual players run.
+Addon lists and configurations for **World of Warcraft: Forever**, kept by the Waifu Herders guild.
 
-## Layout
+## Sections
 
-| Folder | What goes in it |
+| Section | What goes in it |
 | --- | --- |
-| [`recommended/`](recommended/README.md) | The recommended addon list, a good place to start |
-| [`recommended/configs/`](recommended/configs/README.md) | Settings and profiles for the recommended addons |
-| [`players/`](players/README.md) | Each player's own addon list and configs, for example [Bocephus](players/Bocephus/README.md) |
+| [Waifu Herders Recommended Starter Addons](starter/README.md) | A short set of addons for new or returning players. Start here |
+| [Guild Member Recommended Addons](guild-recommended/README.md) | The full list guild members recommend, with [configs](guild-recommended/configs/README.md) |
+| [Players](players/README.md) | Each player's own addon list and configs, for example [Bocephus](players/Bocephus/README.md) |
 
 ## Using a config
 
-1. Install the addons on the [recommended list](recommended/README.md), or the list of the player whose setup you want.
+1. Install the addons on the list you want: the [starter list](starter/README.md), the [guild member list](guild-recommended/README.md), or one player's list.
 2. Find the matching file in that `configs/` folder and import it in game, or copy it into your `WTF` folder as the file says.

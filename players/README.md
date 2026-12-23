@@ -1,6 +1,6 @@
 # Players
 
-Each player's own addon list and configs. Each folder is the setup that player actually runs, which may differ from the [recommended list](../recommended/README.md).
+Each player's own addon list and configs. Each folder is the setup that player actually runs, which may differ from the [Guild Member Recommended Addons](../guild-recommended/README.md).
 
 - [Bocephus](Bocephus/README.md): full UI built on EllesmereUI, 65 addons (Dec 22, 2026).
 
@@ -11,4 +11,4 @@ Each player's own addon list and configs. Each folder is the setup that player a
 3. Put exported profiles and settings in `players/YourName/configs/`.
 4. Add a line for yourself to this list.
 
-Up: [wow-forever](../README.md)
+Up: [wow-forever-waifu-herders](../README.md)
