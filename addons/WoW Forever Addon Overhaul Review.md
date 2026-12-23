@@ -1,0 +1,207 @@
+---
+tags: [gaming, wow-forever, addons, review]
+created: 2026-12-01
+updated: 2026-12-22
+---
+
+# WoW Forever: Addon Overhaul Review
+
+The addons I have **enabled right now** (Dec 22, 2026), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings) and [WoW Forever Best Free Addons](WoW%20Forever%20Best%20Free%20Addons.md).
+
+**Verdict:** nothing is listed twice, and the main conflicts are sorted. What's left are smaller overlaps, where I can turn off a repeated option when it bothers me.
+
+> [!warning] How sure is this?
+> Feature descriptions come from each addon's CurseForge page (Polestar's from GitHub), some of them saved copies from October. **Nothing was tested in game.** Overlaps are my reading of the feature lists, not reported conflicts. Familiar addons such as Pawn, MoveAny and Chattynator are described from how they usually work.
+
+## Conflicts already sorted (Dec 22, 2026)
+
+- **Auction prices:** removed Auctionator TSM Bridge, kept Auctionator.
+- **Damage predictions:** removed DoesItDie, kept DoesItDiePlus.
+- **Chat:** turned off in EllesmereUI and OakUI, so Chattynator owns the chat window.
+- **Bags:** turned off in EllesmereUI and OakUI, so Baganator owns the bags.
+- **World map:** removed Forever Maps, kept OpenMap with Flightmap and No Dungeon Map.
+- **Navigation arrow:** using Polestar's. EasyFind: GPS Navigation and GearQuest Forever can show arrows too, so leave theirs off.
+- **Questie's database:** QuestieDB is installed. Update it together with Questie.
+
+## Overlapping features
+
+These can run together, but they repeat each other. Pick one for each job and turn the option off in the rest.
+
+| Job | Addons | Suggestion |
+|---|---|---|
+| Auction house | Auctionator, TradeSkillMaster | Both have an auction window, so use one for daily buying and selling. Keep both enabled: TrackMe and Profession Planner can use Auctionator's prices, and EasyFind: TSM requires TSM. |
+| Whispers | Whisper Messenger, Chattynator | Fine together. Use Whisper Messenger's "hide from default chat" option so whispers don't show twice. |
+| Gear upgrades and BiS | Pawn, GearQuest Forever, Polestar, DoesItDiePlus, AtlasLoot | The first four add upgrade arrows, and AtlasLoot adds BiS lines to tooltips. Keep **Pawn** for arrows (EasyFind's Pawn extension needs it). Keep GearQuest only for finding where gear comes from. |
+| Item tooltips | TipTac, EllesmereUI tooltip reskin, SellAdvisor, ItemTooltipProfessionIcons, DoesItDiePlus, AtlasLoot, Attune | Let TipTac style the tooltip and turn off EllesmereUI's tooltip reskin. The rest add lines, so trim whichever I don't read. |
+| Buff reminders | Manners, Glowing Bars, EllesmereUI AuraBuff Reminders, HunterSuite, ShamanPower | Pick one general addon. Manners also buffs other players, so it's the best fit. Leave class reminders to HunterSuite and ShamanPower. |
+| Action button glows | Glowing Bars, DoesItDiePlus, EllesmereUI Action Bars | Use one. Glowing Bars' page only mentions Blizzard's own bars, so check that it works on EllesmereUI's. |
+| Nameplate extras | EllesmereUI Nameplates, Aggro Gauge, DoesItDiePlus | EllesmereUI draws the plates and the other two add to them. Turn off extras if plates get crowded. |
+| Quest pins and tracker | Questie, Polestar, EllesmereUI Quest Tracker | Turn off quest map markers in Questie or Polestar. Use only one tracker. |
+| Auto accept / turn in | Polestar, Questie, DialogueUI, EllesmereUI QoL | Turn it on in **one** place. Polestar makes sense while following its guides. |
+| Dungeon info | DungeonJournal, AtlasLoot, Attune | DungeonJournal and AtlasLoot both list boss loot. Keep DungeonJournal (OpenMap - No Dungeon Map and an EasyFind extension use it). Keep AtlasLoot only for raid loot and BiS lists. Attune tracks attunements, so it's separate. |
+| Sell or keep advice | SellAdvisor, Loot Triage | Different moments: SellAdvisor advises in tooltips, Loot Triage helps when bags are full. Keep both, or drop Loot Triage if bags rarely fill. |
+| Gathering nodes | GatherLite, Lueur | Keep GatherLite for nodes and leave Lueur's optional minimap icons off (`/lueur`). |
+| Hunter pets | HunterSuite, Hunter Pet Atlas | Both warn about pet happiness and offer a Feed button. Use HunterSuite for that and the Atlas for finding pets. |
+| Notes | ForeverNotes, EasyFind: Notes Extension, Social Diary | All three can keep notes on players. Keep the EasyFind extension if I use EasyFind: TSM, which **requires** it. Pick one place for player notes. |
+| Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
+| Gold and history | TrackMe, GTax Forever, AltStable | TrackMe covers one character's history, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
+| Alt inventories | AltStable, Syndicator | Both track bags and banks on alts. Syndicator has to stay for Baganator. |
+| Moving frames | MoveAny, EllesmereUI (Unlock Mode), OakUI's Edit Mode layout | Use MoveAny only for frames EllesmereUI doesn't control. |
+| Macros | GSE, Ronin, Macro Toolkit | Not a duplicate: Ronin supplies sequences to GSE, and Macro Toolkit edits normal macros. |
+
+## Alert and invite settings
+
+Which addon handles each one, so the same alert doesn't show twice.
+
+| Feature | Handled by | In the other addon |
+|---|---|---|
+| Auto accept group invites (friends and guild) | **OneForAll** | EllesmereUI has the option too, but I couldn't find its Friends List settings |
+| Low durability warning | **EllesmereUI** | Leave off in OneForAll |
+| Time left while crafting | **EllesmereUI** | Leave off in OneForAll |
+
+Type `/eui` to open EllesmereUI's settings.
+
+**Low durability warning**
+
+1. Open **Quality of Life**, then the **QoL** tab.
+2. Turn on **Low Durability Warning**. It only warns out of combat.
+3. Use the cog beside it to adjust the warning.
+
+**Time left while crafting**
+
+1. Open **Resource Bars**, then the **Cast Bar** tab.
+2. Under **LAYOUT**, check that **Enable Player Cast Bar** is on.
+3. Set **Craft Batches** to **Full Time Text** (the timer counts down the whole batch) or **Merge Bar** (one bar fills across the whole batch).
+
+If I use the small cast bar under the player frame instead, the setting is **Full Craft Time**, in the cog beside the cast bar's duration text under **Unit Frames** > **Player**.
+
+## Fine together
+
+- **EllesmereUI and OakUI:** OakUI installs layouts into EllesmereUI and requires it.
+- **Baganator, BaganatorPlus and Syndicator:** BaganatorPlus adds item locking, and Syndicator is the data backend.
+- **OpenMap - No Dungeon Map:** it exists to stop OpenMap and DungeonJournal fighting over the map. Keep it while I run both.
+- **Polestar Guides and Polestar Arcade:** the Arcade is only minigames for flights, so it's safe to remove.
+- **Masque, OPie and OPie Masque** work as a set.
+- **BugGrabber and BugSack** are a pair. AddonProfiler is only needed when checking what's slow.
+- **Class addons:** disable HunterSuite and Hunter Pet Atlas on non-hunters, and ShamanPower on non-shamans.
+- **LayerSwap:** with hosting on, it automatically invites players who ask for a layer. Turn hosting off if I don't want that.
+
+## Enabled addons by type
+
+### Action Bars
+
+- [Glowing Bars](https://www.curseforge.com/wow/addons/glowing-bars): button glows for missing buffs, procs and cooldowns
+- [Masque](https://www.curseforge.com/wow/addons/masque): button skins
+- [OPie](https://www.curseforge.com/wow/addons/opie): radial menus
+- [OPie Masque](https://www.curseforge.com/wow/addons/opie-masque-revived): Masque skins for OPie rings
+
+### Alts and Character Tracking
+
+- [AltStable](https://www.curseforge.com/wow/addons/altstable): gear, professions, gold and lockouts across alts
+- [TrackMe](https://www.curseforge.com/wow/addons/trackme): activity, loot and gold history
+
+### Auction and Economy
+
+- [Auctionator](https://www.curseforge.com/wow/addons/auctionator): auction house scanning and posting
+- [SellAdvisor](https://www.curseforge.com/wow/addons/selladvisor): vendor, auction or disenchant advice in tooltips
+- [TradeSkillMaster](https://www.curseforge.com/wow/addons/tradeskill-master): auction, crafting and price tools
+
+### Bags and Loot
+
+- [Baganator](https://www.curseforge.com/wow/addons/baganator): combined bags and bank
+- [BaganatorPlus](https://www.curseforge.com/wow/addons/baganatorplus): item locking for Baganator
+- [Loot Triage](https://www.curseforge.com/wow/addons/loot-triage): shows what to drop when bags are full
+- [Syndicator](https://www.curseforge.com/wow/addons/syndicator): inventory data for Baganator
+
+### Chat
+
+- [Chattynator](https://www.curseforge.com/wow/addons/chattynator): chat window replacement
+- [Whisper Messenger](https://www.curseforge.com/wow/addons/whisper-messenger): whispers in a messenger-style window
+
+### Class Tools
+
+- [Hunter Pet Atlas](https://www.curseforge.com/wow/addons/hunter-pet-atlas): tameable beasts, spawn maps and pet advice
+- [HunterSuite](https://www.curseforge.com/wow/addons/huntersuite): shot timer, range, pet card and reminders
+- [ShamanPower](https://www.curseforge.com/wow/addons/shamanpower): totem bar, shields and imbues
+- [Talents Forever](https://www.curseforge.com/wow/addons/talents-forever): talent planner
+- [What's Training?](https://www.curseforge.com/wow/addons/whats-training): available trainer spells
+
+### Combat
+
+- [Aggro Gauge](https://www.curseforge.com/wow/addons/aggro-gauge): aggro range and threat on nameplates
+- [DoesItDiePlus](https://www.curseforge.com/wow/addons/doesitdieplus): damage and healing predictions, glows and tooltips
+- [Manners](https://www.curseforge.com/wow/addons/manners): one-click buffs and buff reminders
+
+### Dungeons, Loot Tables and Gear
+
+- [AtlasLoot Forever](https://www.curseforge.com/wow/addons/atlasloot-forever): loot tables and BiS lists
+- [Attune](https://www.curseforge.com/wow/addons/attune): attunement progress
+- [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
+- [GearQuest Forever](https://www.curseforge.com/wow/addons/gearquest-forever): gear recommendations and where to get them
+- [Pawn](https://www.curseforge.com/wow/addons/pawn): upgrade comparison
+
+### Group and Guild
+
+- [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
+- [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
+- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers
+- [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
+- [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players I've met
+
+### Macros
+
+- [GSE](https://www.curseforge.com/wow/addons/gse-gnome-sequencer-enhanced-advanced-macros): macro sequences
+- [Macro Toolkit](https://www.curseforge.com/wow/addons/macro-toolkit): macro editor
+- [Ronin - GSE Suite](https://www.curseforge.com/wow/addons/ronin): ready-made GSE sequences
+
+### Maps and Navigation
+
+- [OpenMap](https://www.curseforge.com/wow/addons/openmap): seamless world map
+- [OpenMap Flightmap](https://www.curseforge.com/wow/addons/openmap-flightmap): flight master map
+- [OpenMap - No Dungeon Map](https://www.curseforge.com/wow/addons/openmap-nodungeonmap): hands dungeon maps to DungeonJournal
+
+### Professions and Gathering
+
+- [Forever Fishing](https://www.curseforge.com/wow/addons/forever-fishing): fishing and cooking tools
+- [GatherLite](https://www.curseforge.com/wow/addons/gatherlite): gathering nodes and routes
+- [ItemTooltipProfessionIcons](https://www.curseforge.com/wow/addons/itemtooltipprofessionicons): shows which professions use an item
+- [Lueur](https://www.curseforge.com/wow/addons/lueur): glow on the object I'm about to interact with
+- [Profession Planner](https://www.curseforge.com/wow/addons/profplanner): cheapest way to level professions
+
+### Questing and Leveling
+
+- [DialogueUI](https://www.curseforge.com/wow/addons/dialogueui): quest and gossip window
+- [Polestar Guides](https://www.curseforge.com/wow/addons/polestar): free 1-60 leveling guides with an arrow
+- [Polestar Arcade](https://www.curseforge.com/wow/addons/polestar-arcade): minigames for flights
+- [Questie](https://www.curseforge.com/wow/addons/questie): quest data and map icons
+- [QuestieDB](https://www.curseforge.com/wow/addons/questiedb): quest database that Questie needs
+
+### Search and Notes
+
+- [EasyFind](https://www.curseforge.com/wow/addons/easyfind): search bar for everything in game
+- [EasyFind: DungeonJournal Extension](https://www.curseforge.com/wow/addons/easyfind-dungeonjournal-extension)
+- [EasyFind: GPS Navigation Extension](https://www.curseforge.com/wow/addons/easyfind-gps-navigation-extension)
+- [EasyFind: Notes Extension](https://www.curseforge.com/wow/addons/easyfind-notes-extension)
+- [EasyFind: Pawn Extension](https://www.curseforge.com/wow/addons/easyfind-pawn-extension)
+- [EasyFind: Questie Extension](https://www.curseforge.com/wow/addons/easyfind-questie-extension)
+- [EasyFind: TSM Extension](https://www.curseforge.com/wow/addons/easyfind-tsm-extension)
+- [ForeverNotes](https://www.curseforge.com/wow/addons/forevernotes): notebook, checklists and player notes
+
+### UI and Tooltips
+
+- [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui): full UI (bars, frames, nameplates, minimap and more)
+- [MoveAny](https://www.curseforge.com/wow/addons/moveany): moves windows and frames
+- [OakUI](https://www.curseforge.com/wow/addons/oakui): layouts for EllesmereUI
+- [TipTac Reborn](https://www.curseforge.com/wow/addons/tiptac-reborn): tooltip styling
+
+### Utilities and Debugging
+
+- [AddonProfiler](https://www.curseforge.com/wow/addons/numy-addon-profiler): CPU use per addon
+- [BugGrabber](https://www.curseforge.com/wow/addons/bug-grabber): catches errors
+- [BugSack](https://www.curseforge.com/wow/addons/bugsack): shows caught errors
+- [OneForAll](https://www.curseforge.com/wow/addons/oneforall-forever): modular helpers, used for auto accepting group invites
+
+## What changed since the Dec 1-2 list
+
+- **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EasyFind: Notes Extension, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Profession Planner, Ronin, SellAdvisor, ShamanPower, Talents Forever, TrackMe, Whisper Messenger
+- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: RestedXP, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, zTalentPlanner

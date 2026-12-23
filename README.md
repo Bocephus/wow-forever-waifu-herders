@@ -6,7 +6,7 @@ A place to keep and share World of Warcraft addon lists and configurations.
 
 | Folder | What goes in it |
 | --- | --- |
-| [`addons/`](addons/) | Addon lists, notes on what each addon does, and where to get it |
+| [`addons/`](addons/README.md) | Addon lists, conflict reviews and recommendations. Start with the [Addon Overhaul Review](addons/WoW%20Forever%20Addon%20Overhaul%20Review.md) |
 | [`configs/`](configs/) | Exported profiles, import strings, and settings files |
 
 ## Using a config
