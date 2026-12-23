@@ -11,7 +11,7 @@ A starting set of addons for **World of Warcraft: Forever**. It starts from [Boc
 > [!NOTE]
 > Download the file marked **Forever** on CurseForge. Classic Era, TBC or Retail builds won't load. Nothing here was tested in game for this list. The descriptions come from each addon's page.
 
-## Install these together
+## Addons that need each other, and ones that clash
 
 Some addons need another one to work, or only make sense as a set:
 
@@ -22,6 +22,10 @@ Some addons need another one to work, or only make sense as a set:
 - **BugGrabber** and **BugSack** go together.
 - Each **EasyFind** extension needs EasyFind and the addon it extends. The TSM extension also needs the Notes extension.
 - **Ronin** supplies sequences to **GSE**.
+
+Never run these together:
+
+- **HunterSuite** and **GD-Hunter Kit**: both are Hunter shot timer, range and pet tools. Pick one.
 
 ## Addons by type
 
@@ -59,8 +63,12 @@ Some addons need another one to work, or only make sense as a set:
 
 Install only for the classes you play.
 
+> [!WARNING]
+> **HunterSuite and GD-Hunter Kit do the same job**, so run only one of them. Both give Hunters a shot timer, a range display and pet tracking.
+
+- [GD-Hunter Kit](https://www.curseforge.com/wow/addons/gd-hunter-kit) (Hunter): Auto Shot timer, range bar with deadzone, pet threat window, cooldown icons, and pet happiness, health and ammo. Use instead of HunterSuite, not with it.
 - [Hunter Pet Atlas](https://www.curseforge.com/wow/addons/hunter-pet-atlas) (Hunter): tameable beasts, spawn maps and pet advice
-- [HunterSuite](https://www.curseforge.com/wow/addons/huntersuite) (Hunter): shot timer, range, pet card and reminders
+- [HunterSuite](https://www.curseforge.com/wow/addons/huntersuite) (Hunter): shot timer, range, pet card and reminders. Use instead of GD-Hunter Kit, not with it.
 - [ShamanPower](https://www.curseforge.com/wow/addons/shamanpower) (Shaman): totem bar, shields and imbues
 - [Talents Forever](https://www.curseforge.com/wow/addons/talents-forever): talent planner
 - [What's Training?](https://www.curseforge.com/wow/addons/whats-training): available trainer spells
