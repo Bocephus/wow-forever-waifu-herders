@@ -6,7 +6,7 @@ based_on: players/Bocephus (Dec 22, 2026)
 
 # Guild Member Recommended Addons
 
-The addons Waifu Herders guild members recommend for **World of Warcraft: Forever**. The list starts from [Bocephus's current list]((../players/Bocephus/WoW%20Forever%20Addon%20Overhaul%20Review.md)), which also explains which addon handles each job when several of them overlap. Ready-made settings for these addons go in [configs](configs/README.md). For a shorter set to begin with, see the [starter addons](../starter/README.md).
+The addons Waifu Herders guild members recommend for **World of Warcraft: Forever**. The list starts from [Bocephus's current list](../players/Bocephus/WoW%20Forever%20Addon%20Overhaul%20Review.md), which also explains which addon handles each job when several of them overlap. Ready-made settings for these addons go in [configs](configs/README.md). For a shorter set to begin with, see the [starter addons](../starter/README.md).
 
 > [!NOTE]
 > Download the file marked **Forever** on CurseForge. Classic Era, TBC or Retail builds won't load. Nothing here was tested in game for this list. The descriptions come from each addon's page.
