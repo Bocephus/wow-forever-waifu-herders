@@ -5,17 +5,22 @@ updated: 2026-12-23
 
 # Waifu Herders Recommended Starter Addons
 
-A short set of addons for new or returning **World of Warcraft: Forever** players in Waifu Herders. Once you're settled in, the [Guild Member Recommended Addons](../guild-recommended/README.md) list has more.
+A short set of addons for new or returning **World of Warcraft: Forever** players in Waifu Herders. GTax Forever is recommended for every guild member; everything else here is optional. Once you're settled in, the [Guild Member Recommended Addons](../guild-recommended/README.md) list has more.
 
 > [!NOTE]
 > Download the file marked **Forever** on CurseForge. Classic Era, TBC or Retail builds won't load.
 
-## The addons
+## Recommended for every guild member
+
+- [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold. Every Waifu Herders member should install this one.
+
+## Optional
+
+Everything below is optional. Install whichever ones you like, or none of them.
 
 - [Questie](https://www.curseforge.com/wow/addons/questie): quest data and map icons. Also install [QuestieDB](https://www.curseforge.com/wow/addons/questiedb), which Questie needs, and update both at the same time.
 - [Baganator](https://www.curseforge.com/wow/addons/baganator): combined bags and bank. Also install [Syndicator](https://www.curseforge.com/wow/addons/syndicator), which Baganator needs.
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
-- [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
 - [OpenMap](https://www.curseforge.com/wow/addons/openmap): seamless world map
 - [Pawn](https://www.curseforge.com/wow/addons/pawn): upgrade comparison
 
