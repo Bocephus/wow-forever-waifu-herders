@@ -6,7 +6,7 @@ updated: 2026-12-22
 
 # WoW Forever: Addon Overhaul Review
 
-The addons I have **enabled right now** (Dec 22, 2026), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings) and [WoW Forever Best Free Addons](WoW%20Forever%20Best%20Free%20Addons.md).
+The addons I have **enabled right now** (Dec 22, 2026), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings).
 
 **Verdict:** nothing is listed twice, and the main conflicts are sorted. What's left are smaller overlaps, where I can turn off a repeated option when it bothers me.
 

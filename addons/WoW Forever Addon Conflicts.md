@@ -6,7 +6,7 @@ sources: [curseforge.com/wow/addons/naowhforever, curseforge.com/wow/addons/elle
 
 # WoW Forever: Addon Conflicts in My Setup
 
-A review of my loaded addon list (Nov 16, 2026) for features that two or more addons both do. The goal is to keep every addon I like and turn off the **duplicate module or option** instead of removing whole addons. Related: [WoW Forever Best Free Addons](WoW%20Forever%20Best%20Free%20Addons.md).
+A review of my loaded addon list (Nov 16, 2026) for features that two or more addons both do. The goal is to keep every addon I like and turn off the **duplicate module or option** instead of removing whole addons.
 
 **My chosen split:** Questie for quest data and map icons, EllesmereUI for the quest tracker, Naowh Forever for navigation.
 
