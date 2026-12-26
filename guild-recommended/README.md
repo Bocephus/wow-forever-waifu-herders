@@ -1,7 +1,7 @@
 ---
 title: Guild Member Recommended Addons
-updated: 2026-12-23
-based_on: players/Bocephus (Dec 22, 2026)
+updated: 2026-12-26
+based_on: players/Bocephus (Dec 26, 2026)
 ---
 
 # Guild Member Recommended Addons
@@ -84,6 +84,7 @@ Install only for the classes you play.
 - [AtlasLoot Forever](https://www.curseforge.com/wow/addons/atlasloot-forever): loot tables and BiS lists
 - [Attune](https://www.curseforge.com/wow/addons/attune): attunement progress
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
+- [Forever Dungeon Routes](https://www.curseforge.com/wow/addons/forever-dungeon-routes): dungeon and raid routes, boss order and raid boss guides (`/fdr`). Works alongside DungeonJournal and OpenMap - No Dungeon Map
 - [GearQuest Forever](https://www.curseforge.com/wow/addons/gearquest-forever): gear recommendations and where to get them
 - [Pawn](https://www.curseforge.com/wow/addons/pawn): upgrade comparison
 

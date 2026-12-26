@@ -27,14 +27,14 @@ The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Rout
 
 [Forever Dungeon Routes](https://www.curseforge.com/wow/addons/forever-dungeon-routes) (1.8.0, Dec 24) draws a route, boss order and tips on maps of all 34 Forever dungeons and raids, ticks bosses off as they die, shows quest goals on the dungeon map, and adds animated guides for 23 raid bosses. It has no dependencies. Open it with `/fdr`; settings are behind its gear button.
 
-Nothing in my list does the same thing outright, but it overlaps with four addons:
+**Tested in game Dec 26: it works without issue** alongside the rest of the list. Nothing in my list does the same thing outright, but it overlaps with four addons:
 
-- **DungeonJournal and OpenMap - No Dungeon Map (possible conflict):** DungeonJournal already shows dungeon maps with bosses and quests, and No Dungeon Map exists to hand dungeon maps to DungeonJournal instead of OpenMap. Forever Dungeon Routes is a third addon drawing dungeon maps. Its page doesn't say whether it replaces the world map's dungeon view or opens its own window, so check in game that the map shows one layer, not two. If they clash, decide which one owns dungeon maps. Keep DungeonJournal either way for its loot lists and the EasyFind extension.
+- **DungeonJournal and OpenMap - No Dungeon Map:** DungeonJournal already shows dungeon maps with bosses and quests, and No Dungeon Map hands dungeon maps to DungeonJournal instead of OpenMap. Forever Dungeon Routes also draws dungeon maps, but in testing they didn't clash. Keep DungeonJournal for its loot lists and the EasyFind extension.
 - **Questie:** both mark quest objectives inside dungeons. Turn off quest goals in one of them if the dungeon map gets crowded.
 - **Polestar and EasyFind: GPS Navigation:** Forever Dungeon Routes has an experimental position arrow on the dungeon map. It's off by default and only works inside dungeons, so leave it off unless I want it.
 - **AtlasLoot:** no loot overlap. Forever Dungeon Routes covers routes and fights, AtlasLoot covers raid loot and BiS lists.
 
-Its minimap button joins the others on EllesmereUI's minimap. Not tested in game yet.
+Its minimap button joins the others on EllesmereUI's minimap.
 
 ## Overlapping features
 
@@ -52,7 +52,7 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Quest pins and tracker | Questie, Polestar, EllesmereUI Quest Tracker, Forever Dungeon Routes (dungeons only) | Turn off quest map markers in Questie or Polestar. Use only one tracker. Inside dungeons, Forever Dungeon Routes also marks quest goals. |
 | Auto accept / turn in | Polestar, Questie, DialogueUI, EllesmereUI QoL | Turn it on in **one** place. Polestar makes sense while following its guides. |
 | Dungeon info | DungeonJournal, AtlasLoot, Attune, Forever Dungeon Routes | DungeonJournal and AtlasLoot both list boss loot. Keep DungeonJournal (OpenMap - No Dungeon Map and an EasyFind extension use it). Keep AtlasLoot only for raid loot and BiS lists. Attune tracks attunements, so it's separate. Forever Dungeon Routes adds routes, boss order and raid boss guides, but no loot. |
-| Dungeon maps | DungeonJournal, Forever Dungeon Routes, OpenMap (blocked by No Dungeon Map) | Check in game that only one addon draws each dungeon map. See [Added Dec 26](#added-dec-26-2026-forever-dungeon-routes). |
+| Dungeon maps | DungeonJournal, Forever Dungeon Routes, OpenMap (blocked by No Dungeon Map) | Fine together: no clash when tested on Dec 26. See "Added Dec 26, 2026" above. |
 | Sell or keep advice | SellAdvisor, Loot Triage | Different moments: SellAdvisor advises in tooltips, Loot Triage helps when bags are full. Keep both, or drop Loot Triage if bags rarely fill. |
 | Gathering nodes | GatherLite, Lueur | Keep GatherLite for nodes and leave Lueur's optional minimap icons off (`/lueur`). |
 | Hunter pets | HunterSuite, Hunter Pet Atlas | Both warn about pet happiness and offer a Feed button. Use HunterSuite for that and the Atlas for finding pets. |
@@ -93,7 +93,7 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 - **EllesmereUI and OakUI:** OakUI installs layouts into EllesmereUI and requires it.
 - **Baganator, BaganatorPlus and Syndicator:** BaganatorPlus adds item locking, and Syndicator is the data backend.
-- **OpenMap - No Dungeon Map:** it exists to stop OpenMap and DungeonJournal fighting over the map. Keep it while I run both. Forever Dungeon Routes also draws dungeon maps, so check that it doesn't bring the fight back.
+- **OpenMap - No Dungeon Map:** it exists to stop OpenMap and DungeonJournal fighting over the map. Keep it while I run both. Forever Dungeon Routes also draws dungeon maps and works alongside them (tested Dec 26).
 - **Polestar Guides and Polestar Arcade:** the Arcade is only minigames for flights, so it's safe to remove.
 - **Masque, OPie and OPie Masque** work as a set.
 - **BugGrabber and BugSack** are a pair. AddonProfiler is only needed when checking what's slow.
