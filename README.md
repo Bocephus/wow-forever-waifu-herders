@@ -14,3 +14,11 @@ Addon lists and configurations for **World of Warcraft: Forever**, kept by the W
 
 1. Install the addons on the list you want: the [starter list](starter/README.md), the [guild member list](guild-recommended/README.md), or one player's list.
 2. Find the matching file in that `configs/` folder and import it in game, or copy it into your `WTF` folder as the file says.
+
+## Contributing
+
+The `main` branch is protected, so every change goes through a pull request:
+
+1. Make a branch (or a fork, if you don't have write access).
+2. Commit your changes there and open a pull request into `main`.
+3. Merge it once it's ready.
