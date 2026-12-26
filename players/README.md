@@ -2,7 +2,7 @@
 
 Each player's own addon list and configs. Each folder is the setup that player actually runs, which may differ from the [Guild Member Recommended Addons](../guild-recommended/README.md).
 
-- [Bocephus](Bocephus/README.md): full UI built on EllesmereUI, 65 addons (Dec 22, 2026).
+- [Bocephus](Bocephus/README.md): full UI built on EllesmereUI, 66 addons (Dec 26, 2026).
 
 ## Adding yourself
 
