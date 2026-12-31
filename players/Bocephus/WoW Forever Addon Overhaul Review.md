@@ -1,12 +1,12 @@
 ---
 tags: [gaming, wow-forever, addons, review]
 created: 2026-12-01
-updated: 2026-12-26
+updated: 2026-12-30
 ---
 
 # WoW Forever: Addon Overhaul Review
 
-The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Routes on Dec 26), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings).
+The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Routes on Dec 26, and HunterPetSpells and Ellesmere Pet Plus on Dec 30), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings).
 
 **Verdict:** nothing is listed twice, and the main conflicts are sorted. What's left are smaller overlaps, where I can turn off a repeated option when it bothers me.
 
@@ -22,6 +22,22 @@ The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Rout
 - **World map:** removed Forever Maps, kept OpenMap with Flightmap and No Dungeon Map.
 - **Navigation arrow:** using Polestar's. EasyFind: GPS Navigation and GearQuest Forever can show arrows too, so leave theirs off.
 - **Questie's database:** QuestieDB is installed. Update it together with Questie.
+
+## Added Dec 30, 2026: HunterPetSpells and Ellesmere Pet Plus
+
+Both are for hunters only and made for WoW Forever. **Not tested in game yet.**
+
+[HunterPetSpells](https://www.curseforge.com/wow/addons/hunterpetspells) (1.1.0, Nov 19) tracks which pet abilities and ranks I've learned: all 23 taught by wild beasts, plus the Pet Trainer ones. It alerts me when I learn a new one. Open it with `/petspells` or `/hps`; `/petspells config` opens the settings. CurseForge lists LibDBIcon-1.0 as a required dependency.
+
+- **Hunter Pet Atlas:** the Atlas lists every ability and which beasts teach it, and HunterPetSpells shows which ones I'm missing. They work as a pair: find the gap in HunterPetSpells, then the beast in the Atlas.
+- **HunterSuite (repeated feature):** both have a low ammo warning. Keep HunterSuite's, which also estimates how many minutes of shooting are left, and turn off the ammo icon in HunterPetSpells.
+- **Minimap button:** hide it with `/petspells minimap` if the minimap gets crowded.
+
+[Ellesmere Pet Plus](https://www.curseforge.com/wow/addons/ellesmere-pet-plus) (1.2.0, Dec 16) adds an XP bar to EllesmereUI's pet frame, with XP per hour and time to next level on hover, and shows pet happiness as an icon, a coloured border or both. Open it with `/petplus`, or **Pet Frame Plus** at the bottom of EllesmereUI's sidebar.
+
+- **EllesmereUI:** required, with the **Unit Frames** module and its pet frame turned on. Hover text, click-to-feed, size and position stay in EllesmereUI under **Unit Frames** > **Pet** > **Pet Happiness**.
+- **HunterSuite and Hunter Pet Atlas (repeated feature):** HunterSuite's Pet Card also shows happiness and feeds on click, and the Atlas has a hunger alert with its own Feed button. Use Ellesmere Pet Plus for the XP bar and the happiness border, and HunterSuite for feeding and warnings.
+- **EUI Pet XP Bar:** Ellesmere Pet Plus replaces it. It isn't on my list, but running both would show two bars.
 
 ## Added Dec 26, 2026: Forever Dungeon Routes
 
@@ -55,7 +71,9 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Dungeon maps | DungeonJournal, Forever Dungeon Routes, OpenMap (blocked by No Dungeon Map) | Fine together: no clash when tested on Dec 26. See "Added Dec 26, 2026" above. |
 | Sell or keep advice | SellAdvisor, Loot Triage | Different moments: SellAdvisor advises in tooltips, Loot Triage helps when bags are full. Keep both, or drop Loot Triage if bags rarely fill. |
 | Gathering nodes | GatherLite, Lueur | Keep GatherLite for nodes and leave Lueur's optional minimap icons off (`/lueur`). |
-| Hunter pets | HunterSuite, Hunter Pet Atlas | Both warn about pet happiness and offer a Feed button. Use HunterSuite for that and the Atlas for finding pets. |
+| Pet happiness and feeding | HunterSuite, Hunter Pet Atlas, Ellesmere Pet Plus (on EllesmereUI's pet frame) | All three show or warn about happiness. Use HunterSuite for feeding and warnings, the Atlas for finding pets, and Ellesmere Pet Plus for the pet XP bar and happiness border. |
+| Pet abilities | HunterPetSpells, Hunter Pet Atlas | Not a duplicate: HunterPetSpells tracks what I've learned, the Atlas shows which beasts teach it. |
+| Ammo warning | HunterSuite, HunterPetSpells | Keep HunterSuite's and turn off the ammo icon in HunterPetSpells. |
 | Notes | ForeverNotes, EasyFind: Notes Extension, Social Diary | All three can keep notes on players. Keep the EasyFind extension if I use EasyFind: TSM, which **requires** it. Pick one place for player notes. |
 | Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
 | Gold and history | TrackMe, GTax Forever, AltStable | TrackMe covers one character's history, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
@@ -97,7 +115,7 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 - **Polestar Guides and Polestar Arcade:** the Arcade is only minigames for flights, so it's safe to remove.
 - **Masque, OPie and OPie Masque** work as a set.
 - **BugGrabber and BugSack** are a pair. AddonProfiler is only needed when checking what's slow.
-- **Class addons:** disable HunterSuite and Hunter Pet Atlas on non-hunters, and ShamanPower on non-shamans.
+- **Class addons:** disable HunterSuite, Hunter Pet Atlas, HunterPetSpells and Ellesmere Pet Plus on non-hunters, and ShamanPower on non-shamans.
 - **LayerSwap:** with hosting on, it automatically invites players who ask for a layer. Turn hosting off if I don't want that.
 
 ## Enabled addons by type
@@ -134,7 +152,9 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 ### Class Tools
 
+- [Ellesmere Pet Plus](https://www.curseforge.com/wow/addons/ellesmere-pet-plus): pet XP bar and happiness display for EllesmereUI's pet frame
 - [Hunter Pet Atlas](https://www.curseforge.com/wow/addons/hunter-pet-atlas): tameable beasts, spawn maps and pet advice
+- [HunterPetSpells](https://www.curseforge.com/wow/addons/hunterpetspells): which pet abilities and ranks I've learned
 - [HunterSuite](https://www.curseforge.com/wow/addons/huntersuite): shot timer, range, pet card and reminders
 - [ShamanPower](https://www.curseforge.com/wow/addons/shamanpower): totem bar, shields and imbues
 - [Talents Forever](https://www.curseforge.com/wow/addons/talents-forever): talent planner
