@@ -216,9 +216,12 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
 - [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
-- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers
 - [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
 - [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players I've met
+
+### Instance Layers
+
+- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers
 
 ### Macros
 
