@@ -1,6 +1,6 @@
 ---
 title: Guild Member Recommended Addons
-updated: 2026-12-31
+updated: 2027-01-01
 based_on: players/Bocephus (Dec 26, 2026)
 ---
 
@@ -94,9 +94,12 @@ Install only for the classes you play.
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
 - [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
-- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers. With hosting on, it automatically invites players who ask for a layer.
 - [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
 - [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players you've met
+
+### Instance Layers
+
+- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers. With hosting on, it automatically invites players who ask for a layer.
 
 ### Macros
 

@@ -1,12 +1,12 @@
 ---
 tags: [gaming, wow-forever, addons, review]
 created: 2026-12-01
-updated: 2026-12-30
+updated: 2027-01-01
 ---
 
 # WoW Forever: Addon Overhaul Review
 
-The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Routes on Dec 26, and HunterPetSpells and Ellesmere Pet Plus on Dec 30), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings).
+The addons I have **enabled right now** (Jan 1, 2027), checked for duplicates and overlapping features, with a CurseForge link for each one. This replaces the Dec 1 plan to swap EllesmereUI for individual addons: EllesmereUI is back as the base UI. Related: [WoW Forever Addon Conflicts](WoW%20Forever%20Addon%20Conflicts.md) (module-by-module EllesmereUI settings).
 
 **Verdict:** nothing is listed twice, and the main conflicts are sorted. What's left are smaller overlaps, where I can turn off a repeated option when it bothers me.
 
@@ -22,6 +22,37 @@ The addons I have **enabled right now** (Dec 22, 2026, plus Forever Dungeon Rout
 - **World map:** removed Forever Maps, kept OpenMap with Flightmap and No Dungeon Map.
 - **Navigation arrow:** using Polestar's. EasyFind: GPS Navigation and GearQuest Forever can show arrows too, so leave theirs off.
 - **Questie's database:** QuestieDB is installed. Update it together with Questie.
+
+## Changed Jan 1, 2027: TSM replaced
+
+**Removed:** TradeSkillMaster, EasyFind: TSM Extension (it requires TSM), EasyFind: Notes Extension (only EasyFind: TSM needed it), Profession Planner and TrackMe. **Added:** the four addons below. **Not tested in game yet.**
+
+| Job | Was | Now |
+|---|---|---|
+| Crafting queue, materials and disenchanting | TradeSkillMaster | ProfessionsForever |
+| Mailing set items to alts | TradeSkillMaster | ForeverMail |
+| Sales and gold ledger | TradeSkillMaster, TrackMe | Journalator |
+| Leveling professions | Profession Planner | ProfessionsForever's Skill Up Route (`/pf route`) |
+| Buying, posting and cancelling auctions | Auctionator, TradeSkillMaster | Auctionator |
+
+- **[ProfessionsForever](https://www.curseforge.com/wow/addons/professionsforever)** (0.15.0, Dec 31): profession window with a crafting queue, shopping list, alt transfers, cooldowns and recipe sources. Open it with `/pf`. It uses Auctionator's prices, Syndicator's alt inventories, Questie's locations and Polestar's arrow, and has an EllesmereUI skin.
+- **[Blackwater Forever](https://www.curseforge.com/wow/addons/blackwater-forever)** (0.1.0, Nov 30): keeps Blackwater (neutral) auction prices apart from my faction's and shows both in tooltips. It needs Auctionator, though CurseForge doesn't list it as a dependency.
+- **[ForeverMail](https://www.curseforge.com/wow/addons/forevermail)** (2.0.28, Jan 1): replaces the mail window. Rule groups send chosen items to chosen characters, with keep and maximum amounts.
+- **[Journalator](https://www.curseforge.com/wow/addons/journalator)** (12.1.7, Dec 7): records auctions, vendor sales, repairs, loot, mail gold and trades. Open it with `/jnr`. Requires Auctionator. List my alts under **Journalator** > **Ignore Transfers** so gold sent between them isn't counted.
+
+To check in game:
+
+- **ForeverMail and ProfessionsForever:** the Transfer Planner's **Mail** and **Collect from Mailbox** buttons still work with ForeverMail's window open.
+- **ForeverMail and Journalator:** a sale collected with ForeverMail's **Open All** shows up in `/jnr`.
+- **ProfessionsForever and Forever Fishing:** both swap fishing gear, so leave One-Click Fishing unused and check that my normal gear comes back.
+- **Price source:** set SellAdvisor and Forever Fishing to Auctionator if either was using TSM.
+
+## Added Jan 1, 2027: DynamicCam
+
+[DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) (2.22.1, Dec 3) changes the camera by situation: smoother zoom, an over-the-shoulder view, and focus on enemies or NPCs. It needs no other addons. Open its settings with `/dc`. **Not tested in game yet.**
+
+- **DialogueUI (possible conflict):** both can move the camera when I talk to an NPC. Turn off camera movement in DialogueUI's settings, or turn off DynamicCam's NPC interaction situation.
+- **OneForAll:** its **Farther camera zoom** option also changes zoom. Leave it off and set zoom in DynamicCam.
 
 ## Added Dec 30, 2026: HunterPetSpells and Ellesmere Pet Plus
 
@@ -58,10 +89,15 @@ These can run together, but they repeat each other. Pick one for each job and tu
 
 | Job | Addons | Suggestion |
 |---|---|---|
-| Auction house | Auctionator, TradeSkillMaster | Both have an auction window, so use one for daily buying and selling. Keep both enabled: TrackMe and Profession Planner can use Auctionator's prices, and EasyFind: TSM requires TSM. |
+| Auction prices in tooltips | Auctionator, Blackwater Forever, Journalator, SellAdvisor | Not duplicates: Blackwater Forever splits Auctionator's price into home and neutral, Journalator shows my own past prices, and SellAdvisor gives advice. Turn lines off if tooltips get crowded. |
+| Mailbox | ForeverMail, ProfessionsForever | Use ForeverMail for set items and opening mail, and ProfessionsForever's Transfer Planner for materials its crafting queues need. |
+| Disenchant advice | ProfessionsForever, SellAdvisor | Both advise in tooltips. Keep one. |
+| Profession cooldowns | ProfessionsForever, AltStable | Both track cooldowns on alts and alert when they're ready. Keep one set of alerts. |
+| Recipe sources | ProfessionsForever, AltStable, What's Training? | Harmless. What's Training? adds its tab to the standard professions window, so I may not see it in ProfessionsForever's. |
+| Fishing | Forever Fishing, ProfessionsForever (One-Click Fishing) | Both swap gear and apply lures. Use Forever Fishing and leave One-Click Fishing unused. |
 | Whispers | Whisper Messenger, Chattynator | Fine together. Use Whisper Messenger's "hide from default chat" option so whispers don't show twice. |
 | Gear upgrades and BiS | Pawn, GearQuest Forever, Polestar, DoesItDiePlus, AtlasLoot | The first four add upgrade arrows, and AtlasLoot adds BiS lines to tooltips. Keep **Pawn** for arrows (EasyFind's Pawn extension needs it). Keep GearQuest only for finding where gear comes from. |
-| Item tooltips | TipTac, EllesmereUI tooltip reskin, SellAdvisor, ItemTooltipProfessionIcons, DoesItDiePlus, AtlasLoot, Attune | Let TipTac style the tooltip and turn off EllesmereUI's tooltip reskin. The rest add lines, so trim whichever I don't read. |
+| Item tooltips | TipTac, EllesmereUI tooltip reskin, SellAdvisor, ItemTooltipProfessionIcons, ProfessionsForever, AltStable, DoesItDiePlus, AtlasLoot, Attune | Let TipTac style the tooltip and turn off EllesmereUI's tooltip reskin. The rest add lines, so trim whichever I don't read. |
 | Buff reminders | Manners, Glowing Bars, EllesmereUI AuraBuff Reminders, HunterSuite, ShamanPower | Pick one general addon. Manners also buffs other players, so it's the best fit. Leave class reminders to HunterSuite and ShamanPower. |
 | Action button glows | Glowing Bars, DoesItDiePlus, EllesmereUI Action Bars | Use one. Glowing Bars' page only mentions Blizzard's own bars, so check that it works on EllesmereUI's. |
 | Nameplate extras | EllesmereUI Nameplates, Aggro Gauge, DoesItDiePlus | EllesmereUI draws the plates and the other two add to them. Turn off extras if plates get crowded. |
@@ -74,10 +110,11 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Pet happiness and feeding | HunterSuite, Hunter Pet Atlas, Ellesmere Pet Plus (on EllesmereUI's pet frame) | All three show or warn about happiness. Use HunterSuite for feeding and warnings, the Atlas for finding pets, and Ellesmere Pet Plus for the pet XP bar and happiness border. |
 | Pet abilities | HunterPetSpells, Hunter Pet Atlas | Not a duplicate: HunterPetSpells tracks what I've learned, the Atlas shows which beasts teach it. |
 | Ammo warning | HunterSuite, HunterPetSpells | Keep HunterSuite's and turn off the ammo icon in HunterPetSpells. |
-| Notes | ForeverNotes, EasyFind: Notes Extension, Social Diary | All three can keep notes on players. Keep the EasyFind extension if I use EasyFind: TSM, which **requires** it. Pick one place for player notes. |
+| Notes | ForeverNotes, Social Diary | Both can keep notes on players. Pick one place for player notes. |
 | Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
-| Gold and history | TrackMe, GTax Forever, AltStable | TrackMe covers one character's history, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
-| Alt inventories | AltStable, Syndicator | Both track bags and banks on alts. Syndicator has to stay for Baganator. |
+| Gold and history | Journalator, GTax Forever, AltStable | Journalator covers sales, income and spending, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
+| Alt inventories | AltStable, Syndicator, ProfessionsForever | All track bags and banks on alts. Syndicator has to stay for Baganator, and ProfessionsForever reads from it. |
+| Camera | DynamicCam, DialogueUI, OneForAll | Let DynamicCam control the camera. Turn off camera movement in DialogueUI and **Farther camera zoom** in OneForAll. |
 | Moving frames | MoveAny, EllesmereUI (Unlock Mode), OakUI's Edit Mode layout | Use MoveAny only for frames EllesmereUI doesn't control. |
 | Macros | GSE, Ronin, Macro Toolkit | Not a duplicate: Ronin supplies sequences to GSE, and Macro Toolkit edits normal macros. |
 
@@ -130,13 +167,13 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 ### Alts and Character Tracking
 
 - [AltStable](https://www.curseforge.com/wow/addons/altstable): gear, professions, gold and lockouts across alts
-- [TrackMe](https://www.curseforge.com/wow/addons/trackme): activity, loot and gold history
 
 ### Auction and Economy
 
 - [Auctionator](https://www.curseforge.com/wow/addons/auctionator): auction house scanning and posting
+- [Blackwater Forever](https://www.curseforge.com/wow/addons/blackwater-forever): separate home and neutral auction prices in tooltips
+- [Journalator](https://www.curseforge.com/wow/addons/journalator): auction, vendor and gold ledger
 - [SellAdvisor](https://www.curseforge.com/wow/addons/selladvisor): vendor, auction or disenchant advice in tooltips
-- [TradeSkillMaster](https://www.curseforge.com/wow/addons/tradeskill-master): auction, crafting and price tools
 
 ### Bags and Loot
 
@@ -179,15 +216,22 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
 - [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
-- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers
 - [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
 - [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players I've met
+
+### Instance Layers
+
+- [LayerSwap](https://www.curseforge.com/wow/addons/layer): shows and swaps layers
 
 ### Macros
 
 - [GSE](https://www.curseforge.com/wow/addons/gse-gnome-sequencer-enhanced-advanced-macros): macro sequences
 - [Macro Toolkit](https://www.curseforge.com/wow/addons/macro-toolkit): macro editor
 - [Ronin - GSE Suite](https://www.curseforge.com/wow/addons/ronin): ready-made GSE sequences
+
+### Mail
+
+- [ForeverMail](https://www.curseforge.com/wow/addons/forevermail): mailbox window with rules for sending items to alts
 
 ### Maps and Navigation
 
@@ -201,7 +245,7 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 - [GatherLite](https://www.curseforge.com/wow/addons/gatherlite): gathering nodes and routes
 - [ItemTooltipProfessionIcons](https://www.curseforge.com/wow/addons/itemtooltipprofessionicons): shows which professions use an item
 - [Lueur](https://www.curseforge.com/wow/addons/lueur): glow on the object I'm about to interact with
-- [Profession Planner](https://www.curseforge.com/wow/addons/profplanner): cheapest way to level professions
+- [ProfessionsForever](https://www.curseforge.com/wow/addons/professionsforever): profession window, crafting queue, shopping list and leveling routes
 
 ### Questing and Leveling
 
@@ -216,14 +260,13 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 - [EasyFind](https://www.curseforge.com/wow/addons/easyfind): search bar for everything in game
 - [EasyFind: DungeonJournal Extension](https://www.curseforge.com/wow/addons/easyfind-dungeonjournal-extension)
 - [EasyFind: GPS Navigation Extension](https://www.curseforge.com/wow/addons/easyfind-gps-navigation-extension)
-- [EasyFind: Notes Extension](https://www.curseforge.com/wow/addons/easyfind-notes-extension)
 - [EasyFind: Pawn Extension](https://www.curseforge.com/wow/addons/easyfind-pawn-extension)
 - [EasyFind: Questie Extension](https://www.curseforge.com/wow/addons/easyfind-questie-extension)
-- [EasyFind: TSM Extension](https://www.curseforge.com/wow/addons/easyfind-tsm-extension)
 - [ForeverNotes](https://www.curseforge.com/wow/addons/forevernotes): notebook, checklists and player notes
 
 ### UI and Tooltips
 
+- [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam): camera zoom, angle and focus by situation
 - [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui): full UI (bars, frames, nameplates, minimap and more)
 - [MoveAny](https://www.curseforge.com/wow/addons/moveany): moves windows and frames
 - [OakUI](https://www.curseforge.com/wow/addons/oakui): layouts for EllesmereUI
@@ -238,5 +281,5 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 ## What changed since the Dec 1-2 list
 
-- **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EasyFind: Notes Extension, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Profession Planner, Ronin, SellAdvisor, ShamanPower, Talents Forever, TrackMe, Whisper Messenger
-- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: RestedXP, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, zTalentPlanner
+- **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Ronin, SellAdvisor, ShamanPower, Talents Forever, Whisper Messenger
+- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: Notes Extension, EasyFind: RestedXP, EasyFind: TSM, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, TradeSkillMaster, zTalentPlanner
