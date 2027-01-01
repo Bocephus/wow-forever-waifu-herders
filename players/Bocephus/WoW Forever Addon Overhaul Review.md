@@ -25,7 +25,7 @@ The addons I have **enabled right now** (Jan 1, 2027), checked for duplicates an
 
 ## Changed Jan 1, 2027: TSM replaced
 
-**Removed:** TradeSkillMaster, EasyFind: TSM Extension (it requires TSM), Profession Planner and TrackMe. **Added:** the four addons below. **Not tested in game yet.**
+**Removed:** TradeSkillMaster, EasyFind: TSM Extension (it requires TSM), EasyFind: Notes Extension (only EasyFind: TSM needed it), Profession Planner and TrackMe. **Added:** the four addons below. **Not tested in game yet.**
 
 | Job | Was | Now |
 |---|---|---|
@@ -103,7 +103,7 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Pet happiness and feeding | HunterSuite, Hunter Pet Atlas, Ellesmere Pet Plus (on EllesmereUI's pet frame) | All three show or warn about happiness. Use HunterSuite for feeding and warnings, the Atlas for finding pets, and Ellesmere Pet Plus for the pet XP bar and happiness border. |
 | Pet abilities | HunterPetSpells, Hunter Pet Atlas | Not a duplicate: HunterPetSpells tracks what I've learned, the Atlas shows which beasts teach it. |
 | Ammo warning | HunterSuite, HunterPetSpells | Keep HunterSuite's and turn off the ammo icon in HunterPetSpells. |
-| Notes | ForeverNotes, EasyFind: Notes Extension, Social Diary | All three can keep notes on players. EasyFind: TSM was the only addon that needed the EasyFind extension, so it can go if I don't use its notes. Pick one place for player notes. |
+| Notes | ForeverNotes, Social Diary | Both can keep notes on players. Pick one place for player notes. |
 | Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
 | Gold and history | Journalator, GTax Forever, AltStable | Journalator covers sales, income and spending, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
 | Alt inventories | AltStable, Syndicator, ProfessionsForever | All track bags and banks on alts. Syndicator has to stay for Baganator, and ProfessionsForever reads from it. |
@@ -249,7 +249,6 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 - [EasyFind](https://www.curseforge.com/wow/addons/easyfind): search bar for everything in game
 - [EasyFind: DungeonJournal Extension](https://www.curseforge.com/wow/addons/easyfind-dungeonjournal-extension)
 - [EasyFind: GPS Navigation Extension](https://www.curseforge.com/wow/addons/easyfind-gps-navigation-extension)
-- [EasyFind: Notes Extension](https://www.curseforge.com/wow/addons/easyfind-notes-extension)
 - [EasyFind: Pawn Extension](https://www.curseforge.com/wow/addons/easyfind-pawn-extension)
 - [EasyFind: Questie Extension](https://www.curseforge.com/wow/addons/easyfind-questie-extension)
 - [ForeverNotes](https://www.curseforge.com/wow/addons/forevernotes): notebook, checklists and player notes
@@ -270,5 +269,5 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 ## What changed since the Dec 1-2 list
 
-- **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EasyFind: Notes Extension, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Ronin, SellAdvisor, ShamanPower, Talents Forever, Whisper Messenger
-- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: RestedXP, EasyFind: TSM, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, TradeSkillMaster, zTalentPlanner
+- **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Ronin, SellAdvisor, ShamanPower, Talents Forever, Whisper Messenger
+- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: Notes Extension, EasyFind: RestedXP, EasyFind: TSM, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, TradeSkillMaster, zTalentPlanner
