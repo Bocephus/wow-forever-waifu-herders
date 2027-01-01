@@ -47,6 +47,13 @@ To check in game:
 - **ProfessionsForever and Forever Fishing:** both swap fishing gear, so leave One-Click Fishing unused and check that my normal gear comes back.
 - **Price source:** set SellAdvisor and Forever Fishing to Auctionator if either was using TSM.
 
+## Added Jan 1, 2027: DynamicCam
+
+[DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) (2.22.1, Dec 3) changes the camera by situation: smoother zoom, an over-the-shoulder view, and focus on enemies or NPCs. It needs no other addons. Open its settings with `/dc`. **Not tested in game yet.**
+
+- **DialogueUI (possible conflict):** both can move the camera when I talk to an NPC. Turn off camera movement in DialogueUI's settings, or turn off DynamicCam's NPC interaction situation.
+- **OneForAll:** its **Farther camera zoom** option also changes zoom. Leave it off and set zoom in DynamicCam.
+
 ## Added Dec 30, 2026: HunterPetSpells and Ellesmere Pet Plus
 
 Both are for hunters only and made for WoW Forever. **Not tested in game yet.**
@@ -107,6 +114,7 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
 | Gold and history | Journalator, GTax Forever, AltStable | Journalator covers sales, income and spending, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
 | Alt inventories | AltStable, Syndicator, ProfessionsForever | All track bags and banks on alts. Syndicator has to stay for Baganator, and ProfessionsForever reads from it. |
+| Camera | DynamicCam, DialogueUI, OneForAll | Let DynamicCam control the camera. Turn off camera movement in DialogueUI and **Farther camera zoom** in OneForAll. |
 | Moving frames | MoveAny, EllesmereUI (Unlock Mode), OakUI's Edit Mode layout | Use MoveAny only for frames EllesmereUI doesn't control. |
 | Macros | GSE, Ronin, Macro Toolkit | Not a duplicate: Ronin supplies sequences to GSE, and Macro Toolkit edits normal macros. |
 
@@ -255,6 +263,7 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 
 ### UI and Tooltips
 
+- [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam): camera zoom, angle and focus by situation
 - [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui): full UI (bars, frames, nameplates, minimap and more)
 - [MoveAny](https://www.curseforge.com/wow/addons/moveany): moves windows and frames
 - [OakUI](https://www.curseforge.com/wow/addons/oakui): layouts for EllesmereUI
