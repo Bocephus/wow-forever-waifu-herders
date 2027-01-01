@@ -1,6 +1,6 @@
 ---
 title: Guild Member Recommended Addons
-updated: 2026-12-26
+updated: 2026-12-31
 based_on: players/Bocephus (Dec 26, 2026)
 ---
 
@@ -17,6 +17,7 @@ Some addons need another one to work, or only make sense as a set:
 
 - **Questie** needs **QuestieDB**. Update both at the same time.
 - **Baganator** needs **Syndicator**. **BaganatorPlus** is optional.
+- **GearFinder Forever** needs **AtlasLoot Forever**.
 - **OakUI** needs **EllesmereUI**.
 - **OPie Masque** needs **OPie** and **Masque**.
 - **BugGrabber** and **BugSack** go together.
@@ -84,7 +85,8 @@ Install only for the classes you play.
 - [AtlasLoot Forever](https://www.curseforge.com/wow/addons/atlasloot-forever): loot tables and BiS lists
 - [Attune](https://www.curseforge.com/wow/addons/attune): attunement progress
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
-- [Forever Dungeon Routes](https://www.curseforge.com/wow/addons/forever-dungeon-routes): dungeon and raid routes, boss order and raid boss guides (`/fdr`). Works alongside DungeonJournal and OpenMap - No Dungeon Map
+- [Forever Dungeon Routes](https://www.curseforge.com/wow/addons/forever-dungeon-routes): dungeon and raid routes, boss order and raid boss guides (`/fdr`). Works alongside DungeonJournal and OpenMap - No Dungeon Map. If the CurseForge page is missing, install it manually from [GitHub](https://github.com/Checkov23/ForeverDungeonRoutes).
+- [GearFinder Forever](https://www.curseforge.com/wow/addons/gearfinder): dungeon and raid upgrades for your class, role and stat weights (`/gf`). Does a similar job to GearQuest Forever.
 - [GearQuest Forever](https://www.curseforge.com/wow/addons/gearquest-forever): gear recommendations and where to get them
 - [Pawn](https://www.curseforge.com/wow/addons/pawn): upgrade comparison
 
@@ -140,6 +142,7 @@ Install only for the classes you play.
 - [EllesmereUI](https://www.curseforge.com/wow/addons/ellesmereui): full UI (bars, frames, nameplates, minimap and more)
 - [MoveAny](https://www.curseforge.com/wow/addons/moveany): moves windows and frames
 - [OakUI](https://www.curseforge.com/wow/addons/oakui): layouts for EllesmereUI
+- [Offhand](https://www.curseforge.com/wow/addons/offhand): puts the map, bags and other windows on a second monitor. WoW has to run in windowed mode, and WoW Forever also needs its Windows Companion app to keep settings reliably. It takes some setup.
 - [TipTac Reborn](https://www.curseforge.com/wow/addons/tiptac-reborn): tooltip styling
 
 ### Utilities and Debugging
