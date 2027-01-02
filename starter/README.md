@@ -1,6 +1,6 @@
 ---
 title: Waifu Herders Recommended Starter Addons
-updated: 2026-12-23
+updated: 2027-01-01
 ---
 
 # Waifu Herders Recommended Starter Addons
@@ -18,6 +18,7 @@ A short set of addons for new or returning **World of Warcraft: Forever** player
 
 Everything below is optional. Install whichever ones you like, or none of them.
 
+- [GuildHelper](https://www.curseforge.com/wow/addons/guildhelper): guild roster, events, group finder and crafting orders. The more members run it, the more it shows: item level, professions and specs only appear for members who have it.
 - [Questie](https://www.curseforge.com/wow/addons/questie): quest data and map icons. Also install [QuestieDB](https://www.curseforge.com/wow/addons/questiedb), which Questie needs, and update both at the same time.
 - [Baganator](https://www.curseforge.com/wow/addons/baganator): combined bags and bank. Also install [Syndicator](https://www.curseforge.com/wow/addons/syndicator), which Baganator needs.
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests

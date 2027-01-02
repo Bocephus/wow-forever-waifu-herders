@@ -93,6 +93,7 @@ Install only for the classes you play.
 ### Group and Guild
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
+- [GuildHelper](https://www.curseforge.com/wow/addons/guildhelper): guild roster, log, bank view, events and crafting orders (`/guhe`). Item level, professions and specs only show for members who also run it. Its roster and log overlap with Guild Roster Manager.
 - [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
 - [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
 - [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players you've met
