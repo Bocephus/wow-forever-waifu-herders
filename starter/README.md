@@ -5,7 +5,7 @@ updated: 2027-01-01
 
 # Waifu Herders Recommended Starter Addons
 
-A short set of addons for new or returning **World of Warcraft: Forever** players in Waifu Herders. GTax Forever is recommended for every guild member; everything else here is optional. Once you're settled in, the [Guild Member Recommended Addons](../guild-recommended/README.md) list has more.
+A short set of addons for new or returning **World of Warcraft: Forever** players in Waifu Herders. GTax Forever and GuildHelper are recommended for every guild member; everything else here is optional. Once you're settled in, the [Guild Member Recommended Addons](../guild-recommended/README.md) list has more.
 
 > [!NOTE]
 > Download the file marked **Forever** on CurseForge. Classic Era, TBC or Retail builds won't load.
@@ -13,12 +13,12 @@ A short set of addons for new or returning **World of Warcraft: Forever** player
 ## Recommended for every guild member
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold. Every Waifu Herders member should install this one.
+- [GuildHelper](https://www.curseforge.com/wow/addons/guildhelper): guild roster, events, group finder and crafting orders. Every member should install this one too: item level, professions and specs only show for members who have it.
 
 ## Optional
 
 Everything below is optional. Install whichever ones you like, or none of them.
 
-- [GuildHelper](https://www.curseforge.com/wow/addons/guildhelper): guild roster, events, group finder and crafting orders. The more members run it, the more it shows: item level, professions and specs only appear for members who have it.
 - [Questie](https://www.curseforge.com/wow/addons/questie): quest data and map icons. Also install [QuestieDB](https://www.curseforge.com/wow/addons/questiedb), which Questie needs, and update both at the same time.
 - [Baganator](https://www.curseforge.com/wow/addons/baganator): combined bags and bank. Also install [Syndicator](https://www.curseforge.com/wow/addons/syndicator), which Baganator needs.
 - [DungeonJournal](https://www.curseforge.com/wow/addons/dungeonjournal): dungeon bosses, loot and quests
