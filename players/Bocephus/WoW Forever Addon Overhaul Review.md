@@ -47,6 +47,18 @@ To check in game:
 - **ProfessionsForever and Forever Fishing:** both swap fishing gear, so leave One-Click Fishing unused and check that my normal gear comes back.
 - **Price source:** set SellAdvisor and Forever Fishing to Auctionator if either was using TSM.
 
+## Changed Jan 1, 2027: GuildHelper replaces Guild Roster Manager
+
+[GuildHelper](https://www.curseforge.com/wow/addons/guildhelper) (1.0.22, Dec 31) is a guild window with a roster, main and alt detection, guild log, guild bank view, events, group and raid finder, soft reserves and crafting orders. It has no dependencies. Open it with `/guhe` or Shift+J. **Not tested in game yet.**
+
+Guildmates don't need it to appear in the roster, but item level, professions, specs and mains only show for members who also run it.
+
+- **Lost with Guild Roster Manager:** GuildHelper's page doesn't mention a ban list, join and promotion date history, or mass kick and promote macros.
+- **GTax Forever:** keep it. GuildHelper's page doesn't mention guild contributions. Both show the guild bank's items.
+- **LFG Forever (repeated feature):** both find groups and handle raid invites. Use one for listing and inviting.
+- **OneForAll (repeated feature):** both can show guildmates on the world map and find who knows a recipe. Turn the guild map off in one of them.
+- **ProfessionsForever:** not a duplicate. GuildHelper handles guild crafting orders, and ProfessionsForever handles my own crafting queue and alts.
+
 ## Added Jan 1, 2027: DynamicCam
 
 [DynamicCam](https://www.curseforge.com/wow/addons/dynamiccam) (2.22.1, Dec 3) changes the camera by situation: smoother zoom, an over-the-shoulder view, and focus on enemies or NPCs. It needs no other addons. Open its settings with `/dc`. **Not tested in game yet.**
@@ -114,6 +126,9 @@ These can run together, but they repeat each other. Pick one for each job and tu
 | Trainer alerts | What's Training?, Talents Forever, ShamanPower | Keep What's Training? and turn off the trainer card in Talents Forever and the reminder in ShamanPower. |
 | Gold and history | Journalator, GTax Forever, AltStable | Journalator covers sales, income and spending, GTax covers guild contributions, AltStable compares alts. Drop any I don't open. |
 | Alt inventories | AltStable, Syndicator, ProfessionsForever | All track bags and banks on alts. Syndicator has to stay for Baganator, and ProfessionsForever reads from it. |
+| Group finder and raid invites | LFG Forever, GuildHelper | Use one for listing groups and sending raid invites. |
+| Guildmates on the map | GuildHelper, OneForAll | Turn it on in one. OneForAll's only shows members who use OneForAll or OpenMap. |
+| Guild recipes | GuildHelper, OneForAll | Both find which guildmates know a recipe. GuildHelper also takes crafting orders. |
 | Camera | DynamicCam, DialogueUI, OneForAll | Let DynamicCam control the camera. Turn off camera movement in DialogueUI and **Farther camera zoom** in OneForAll. |
 | Moving frames | MoveAny, EllesmereUI (Unlock Mode), OakUI's Edit Mode layout | Use MoveAny only for frames EllesmereUI doesn't control. |
 | Macros | GSE, Ronin, Macro Toolkit | Not a duplicate: Ronin supplies sequences to GSE, and Macro Toolkit edits normal macros. |
@@ -215,7 +230,7 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 ### Group and Guild
 
 - [GTax Forever](https://www.curseforge.com/wow/addons/gtax): guild contributions and gold
-- [Guild Roster Manager](https://www.curseforge.com/wow/addons/guild-roster-manager): guild roster tools
+- [GuildHelper](https://www.curseforge.com/wow/addons/guildhelper): guild roster, log, bank view, events and crafting orders
 - [LFG Forever](https://www.curseforge.com/wow/addons/lfg-forever): group finder filters
 - [Social Diary](https://www.curseforge.com/wow/addons/social-diary): log of players I've met
 
@@ -282,4 +297,4 @@ If I use the small cast bar under the player frame instead, the setting is **Ful
 ## What changed since the Dec 1-2 list
 
 - **Added:** Aggro Gauge, AddonProfiler, Attune, Auctionator, DoesItDiePlus, DungeonJournal, EllesmereUI, ForeverNotes, GatherLite, GTax Forever, Hunter Pet Atlas, HunterSuite, LayerSwap, LFG Forever, OakUI, OneForAll, OpenMap Flightmap, OpenMap - No Dungeon Map, OPie Masque, Polestar Guides, Polestar Arcade, Ronin, SellAdvisor, ShamanPower, Talents Forever, Whisper Messenger
-- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: Notes Extension, EasyFind: RestedXP, EasyFind: TSM, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, TradeSkillMaster, zTalentPlanner
+- **No longer enabled:** AdvancedInterfaceOptions, Details!, DoesItDie, Dominos, EasyFind: Notes Extension, EasyFind: RestedXP, EasyFind: TSM, Forever Dungeon Quest Journal, ForeverAuras, GatherMate2, Guild Roster Manager, Leatrix Plus, MinimapButtonButton, OpenMap - Minimap, OpenMap Tweaks, Platynator, Quartz Redux, RestedXP Guide, RestedXP Professions, RestedXP-Navigator, Shadowed Unit Frames Redux, Shortest Path Forever, Spoken and its audio packs, Titan Panel, TradeSkillMaster, zTalentPlanner
